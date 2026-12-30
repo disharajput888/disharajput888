@@ -56,15 +56,21 @@ I build practical software and automation solutions that are maintainable, reusa
 | **Delivery engineering** | Configured Jenkins jobs, parallel execution and reusable utilities |
 | **Project leadership** | Led automation and full-stack projects, mentored teammates and collaborated with clients |
 
-My company and client work is not published here. This profile will feature independent projects using non-confidential code and data.
+My company and client work is not published here. This profile features independent projects using non-confidential code and data.
 
-### 🌱 Next on my build list
+### 🚀 Personal portfolio projects
 
-- **FinCore** — simulated transaction processing, Java and Spring Boot
-- **AutoForge** — Python automation framework with CI/CD
-- **TalentLens** — independent AI-enabled full-stack application
+| Project | Focus |
+| :--- | :--- |
+| [Playwright Quality Lab](https://github.com/disharajput888/playwright-quality-lab) | Python, UI + REST API tests, GitHub Actions |
+| [Playwright TypeScript Framework](https://github.com/disharajput888/playwright-typescript-framework) | TypeScript, page objects, cross-browser tests |
+| [AutoForge](https://github.com/disharajput888/autoforge) | Selenium, Pytest, Jenkins, Docker |
+| [REST API Automation Suite](https://github.com/disharajput888/rest-api-automation-suite) | API contracts, negative tests and test isolation |
+| [TalentLens](https://github.com/disharajput888/talentlens) | React, Python, skill matching and optional local AI |
+| [FinCore](https://github.com/disharajput888/fincore) | Java, Spring Boot, MySQL, simulated ledger |
+| [AWS S3 Data Processor](https://github.com/disharajput888/aws-s3-data-processor) | Python, CSV validation, optional S3 integration |
 
-These are portfolio ideas, not completed projects. I'll add links when the repositories are ready.
+These are AI-assisted personal learning projects, separate from professional work. Each repository describes its implementation, setup, verified tests and remaining limitations.
 
 ### 🤝 Let's connect
 
